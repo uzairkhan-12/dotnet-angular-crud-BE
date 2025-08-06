@@ -1,0 +1,6 @@
+@DotnetCrudWithAngularApi_HostAddress = http://localhost:5070
+
+GET {{DotnetCrudWithAngularApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
